@@ -1,5 +1,6 @@
 //  #,90,90,400,*
 //   #,0,0,100,*
+
 #define dirPin1 12
 #define stepPin1 13
 #define dirPin2 32
@@ -23,6 +24,7 @@ void setup()
   pinMode(switch4, INPUT);
   delay(5000);
   reset_position();
+  Serial.println("Not....");
 }
 
 void loop()
